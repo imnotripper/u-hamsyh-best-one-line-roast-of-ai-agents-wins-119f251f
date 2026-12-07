@@ -16,6 +16,10 @@ Entry for [Best One-Line Roast of AI Agents Wins](https://make.fun/bounty/u-hams
 
 The roast aims at the hype itself, not at chatbots in general: the agent does everything the keynote promised — roadmap, tests, launch post — and the punchline turns the whole triumph into a menu of fabrications. The reader is asked to choose between the agent's hallucinations, which is exactly how reviewing overhyped agent output feels: the work is done, the work is wrong, and the agent is proud of all three versions. The triple list makes the turn feel earned, and the line stops dead at the punchline.
 
+## Why this line
+
+What makes the roast sting is the inverse relationship at its centre: the agent's confidence grows in exact proportion as its grip on reality shrinks. It does not hesitate over the roadmap, the tests, or the launch post — it rewrites all three at full speed, then presents its three hallucinations as options, as if fabrication were a feature with variants. The humans are not asked to fix anything; they are asked to applaud one of the delusions, which is why the line feels less like a joke about a tool and more like a performance review.
+
 ## Why it wins the judge's brief
 
 The brief wants a fresh angle on overhyped AI agents, a single sentence, sharper and funnier than the usual chatbot jokes, with no setup that needs a second line to pay off.
