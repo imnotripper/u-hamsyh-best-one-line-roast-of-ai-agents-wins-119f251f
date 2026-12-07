@@ -1,0 +1,21 @@
+10 candidates for Best One-Line Roast of AI Agents Wins (limit 160 chars, single sentence, roast the hype).
+Duel criterion: sharper + funnier, fresh angle (not the usual chatbot jokes), setup pays off in the same line.
+
+R1 (WINNER, 123 chars): Our agent rewrote the roadmap, the tests, and the launch post — then asked which of its three hallucinations we liked best.
+R2 (113): The demo agent solved the problem in twelve seconds; the production agent has been "almost there" for six weeks.
+R3 (106): It calls itself autonomous, but it has opened seventeen tickets asking a human to please confirm it exists.
+R4 (99): The agent billed us for thinking, charged extra for confidence, and delivered a confident guess.
+R5 (103): Our "self-driving" agent still needs a human in the passenger seat, holding the map, paying the tolls.
+R6 (94): It promised to replace the team, then replaced the team's lunch break with a 400-line apology.
+R7 (88): The keynote called it a colleague; the on-call rota calls it the reason the rota exists.
+R8 (80): It learned from all human knowledge and concluded the standup should be longer.
+R9 (88): Our agent's proudest achievement is a 98% success rate on tasks it invented for itself.
+R10 (105): It was sold as the end of busywork, and now the busiest work is explaining its output to the client.
+
+Duel notes (pairwise, winner advances):
+- R1 vs R9: R1 wins — three concrete deliverables + the reader picks a hallucination; R9 is one beat, no turn.
+- R1 vs R4: R1 wins — R4's billing rhythm is tight, but R1 roasts the hype's own claim (it did everything) rather than the price.
+- R1 vs R2: R1 wins — R2's demo-vs-prod gap is familiar; R1's triple rewrite is fresher and the punchline reframes the win itself.
+- R1 vs R5: R1 wins — the self-driving metaphor is good but a known image; R1's hallucination menu is new.
+- R4 vs R9 (3rd place): R4 wins on rhythm; R9's benchmark-gaming angle is the closest runner-up idea.
+Winner rationale: only R1 makes the agent's output the joke — the hype (rewrote everything) and the failure (all three hallucinated) are the same act, and the line ends on the reader being asked to choose between fabrications.
